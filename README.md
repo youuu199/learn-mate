@@ -186,6 +186,3 @@ Ensure Apache/PHP has write permission to `uploads/`.
 - Redirect to `?forbidden=1`:
   - Ensure account role matches target area (`/admin`, `/teacher`, student pages).
 
-## License
-
-No license file is currently included in this repository.
